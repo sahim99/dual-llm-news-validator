@@ -17,7 +17,6 @@ build/
 develop-eggs/
 dist/
 eggs/
-lib/
 lib64/
 parts/
 sdist/
@@ -43,5 +42,9 @@ coverage.xml
 
 # Project specific
 output/
-*.png
 !screenshots/*.png
+.next/
+node_modules/
+.vercel/
+.env*
+!.env.example
